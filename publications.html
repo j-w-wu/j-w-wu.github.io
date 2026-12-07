@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications — Jun Wei Wu (武军伟)</title>
+<meta name="description" content="Complete list of journal and conference publications.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="shell">
+
+  <aside class="rail">
+    <div class="monogram">武</div>
+    <h1>Jun Wei Wu</h1>
+    <div class="cn">武 军 伟</div>
+    <div class="affil">
+      <b>Associate Professor</b><br>Southeast University, Nanjing
+      <span class="sep"></span>
+      State Key Laboratory of<br>Millimeter Waves
+    </div>
+    <div class="pills">
+      <a class="pill" href="mailto:jwwu@seu.edu.cn">Email</a>
+      <a class="pill" href="https://scholar.google.com/citations?user=xO0o2GsAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+    </div>
+    <nav>
+      <a class="on" href="publications.html"><span class="dot"></span>All publications</a>
+    </nav>
+    <button class="theme-btn" id="theme-btn" type="button">Dark / Light</button>
+    <div class="rail-foot">Last updated Dec 2025</div>
+  </aside>
+
+  <main>
+    <div class="backbar">
+      <a class="back-top" href="index.html">← Back to profile</a>
+    </div>
+
+    <div class="label"><b>03</b> Publications</div>
+    <h1 class="page-title">All publications</h1>
+    <div class="page-sub">Journal and conference papers, newest first.</div>
+
+    <div class="filters" id="type-filters"></div>
+    <div class="filters" id="year-filters" style="margin-top:8px"></div>
+
+    <p class="page-sub" id="result-count" style="margin:16px 0 4px"></p>
+
+    <div id="list"></div>
+
+    <a class="back-top back-bottom" href="index.html">← Back to profile</a>
+
+    <footer>
+      <span>Jun Wei Wu · 武军伟 · Southeast University</span>
+      <span class="r">Design study · content from j-w-wu.github.io</span>
+    </footer>
+  </main>
+</div>
+
+<script src="data/publications.js"></script>
+<script src="assets/app.js"></script>
+<script>
+/* 返回上一页：有历史就回退，直接打开时退回首页 */
+(function () {
+  [].forEach.call(document.querySelectorAll('.back-top'), function (el) {
+    el.addEventListener('click', function (e) {
+      if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
