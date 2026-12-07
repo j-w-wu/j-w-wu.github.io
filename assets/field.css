@@ -122,7 +122,6 @@ html[data-theme="light"] .field-svg{opacity:.8}
   color:var(--muted);margin:0;line-height:1.7}
 .hero h1{margin:0;font-size:clamp(30px,4.4vw,52px);line-height:1.08;letter-spacing:-.026em;
   font-weight:700}
-.hero h1 em{font-style:normal;color:var(--gold);opacity:.8}
 .hero .sub{margin:16px 0 0;font-size:clamp(15px,1.6vw,19px);color:var(--muted);
   max-width:680px;line-height:1.72}
 .hero .sub b{color:var(--ink);font-weight:600}
