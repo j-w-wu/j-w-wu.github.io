@@ -105,7 +105,7 @@ img{max-width:100%;display:block}
 html[data-theme="light"] .field-svg{opacity:.8}
 .field-svg .ring{fill:none;stroke:var(--gold);stroke-width:1}
 .field-svg .ray{stroke:var(--cyan);stroke-width:1;opacity:.5}
-.hero-inner{position:relative;max-width:980px;margin:0 auto;
+.hero-inner{position:relative;max-width:1060px;margin:0 auto;
   padding:0 var(--gutter) 0 calc(var(--gutter) + 40px)}
 @media (max-width:700px){
   .hero-inner{padding:0 var(--gutter)}
@@ -122,12 +122,9 @@ html[data-theme="light"] .field-svg{opacity:.8}
   color:var(--muted);margin:0;line-height:1.7}
 .hero h1{margin:0;font-size:clamp(30px,4.4vw,52px);line-height:1.08;letter-spacing:-.026em;
   font-weight:700}
-.hero .sub{margin:16px 0 0;font-size:clamp(15px,1.6vw,19px);color:var(--muted);
-  max-width:680px;line-height:1.72}
-.hero .sub b{color:var(--ink);font-weight:600}
 
 .stats{display:flex;flex-wrap:wrap;gap:clamp(24px,5vw,60px);
-  margin:30px 0 0;padding-top:20px;border-top:1px solid var(--line)}
+  margin:34px 0 0;padding-top:20px;border-top:1px solid var(--line)}
 .stats div{position:relative}
 .stats b{display:block;font-family:var(--mono);font-size:clamp(20px,2.4vw,26px);
   font-weight:500;color:var(--ink);letter-spacing:-.02em}
@@ -144,7 +141,7 @@ html[data-theme="light"] .field-svg{opacity:.8}
 
 /* ---------- 通用区块（含贯穿全页的脊线） ---------- */
 main{--gutter:clamp(18px,4vw,44px);
-  position:relative;max-width:980px;margin:0 auto;
+  position:relative;max-width:1060px;margin:0 auto;
   padding:0 var(--gutter) 66px}
 /* 脊线：从首节贯穿到末节，两端渐隐 */
 main::before{content:"";position:absolute;left:calc(var(--gutter) + 2px);top:0;bottom:0;width:1px;
@@ -172,24 +169,28 @@ section{position:relative;padding:46px 0 0 40px;scroll-margin-top:70px}
 
 p.lead{font-size:clamp(17px,1.7vw,19.5px);line-height:1.78;color:var(--ink);margin:0 0 18px;
   max-width:100%}
-p.text{color:var(--muted);max-width:100%;margin:0}
+p.text{color:var(--ink);max-width:100%;margin:0;font-size:clamp(17px,1.7vw,19.5px);line-height:1.78}
 
 /* About 双栏：正文 + 右侧关键事实 */
-.about-grid{display:grid;grid-template-columns:minmax(0,1fr) 232px;
-  gap:clamp(26px,4vw,50px);align-items:start}
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) 288px;
+  gap:clamp(24px,3.4vw,40px);align-items:start}
 @media (max-width:880px){.about-grid{grid-template-columns:1fr;gap:26px}}
 .facts{border-left:1px solid var(--line);padding-left:22px}
+.facts .photo{display:block;width:100%;max-width:100px;height:auto;margin:0 0 14px;
+  border:1px solid var(--line-2);filter:saturate(.97)}
 @media (max-width:880px){
   .facts{border-left:0;border-top:1px solid var(--line);padding:16px 0 0;
     display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+  .facts .photo{grid-column:1/-1;max-width:96px;margin-bottom:12px}
   .facts .f:nth-child(2){padding-top:0}
 }
-.facts .f{padding:12px 0;border-bottom:1px solid var(--line-2)}
+.facts .f{padding:9px 0;border-bottom:1px solid var(--line-2)}
 .facts .f:first-child{padding-top:0}
 .facts .f:last-child{border-bottom:0}
 .facts .k{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;
   color:var(--faint)}
-.facts .v{font-size:14.5px;color:var(--ink);margin-top:4px;line-height:1.55}
+.facts .v{font-size:14.5px;color:var(--ink);margin-top:4px;line-height:1.5}
+.facts .v.sub{margin-top:3px}
 p.text + p.text{margin-top:14px}
 
 /* ---------- 研究方向：图标卡 ---------- */
@@ -206,6 +207,11 @@ p.text + p.text{margin-top:14px}
   text-transform:uppercase}
 .theme h3{margin:8px 0 0;font-size:17px;line-height:1.5;font-weight:600;letter-spacing:-.01em;
   max-width:80%}
+
+/* 整行宽的“总方向”块 */
+.theme.wide{grid-column:1/-1;display:flex;align-items:baseline;gap:18px;padding:22px 24px}
+.theme.wide .k{padding-top:2px}
+.theme.wide h3{margin:0;max-width:none;font-size:17px;letter-spacing:-.01em;line-height:1.5}
 
 /* ---------- 论文 ---------- */
 .pubs{border-top:1px solid var(--line-2)}
@@ -252,7 +258,6 @@ html[data-theme="light"] .fig .ph{background:#ebe9e3}
 .proj .yr{font-family:var(--mono);font-size:11.5px;color:var(--faint);letter-spacing:.02em}
 .proj .t{font-size:14.5px;line-height:1.65}
 .proj .t .zh{display:block}
-.proj .t .en{display:block;font-size:12px;color:var(--faint);margin-top:3px}
 .proj .role{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;
   color:var(--gold);text-align:right}
 @media (max-width:700px){
@@ -276,7 +281,21 @@ html[data-theme="light"] .fig .ph{background:#ebe9e3}
 .teach .c{background:var(--panel);border:1px solid var(--line-2);padding:16px 18px;
   display:flex;justify-content:space-between;gap:16px;align-items:baseline;flex-wrap:wrap}
 .teach .c b{font-size:15px;letter-spacing:-.01em}
-.teach .c span{font-family:var(--mono);font-size:11px;color:var(--faint);letter-spacing:.08em}
+.teach .c .ti{display:flex;flex-direction:column;gap:3px;min-width:0}
+.teach .c .ti b{font-size:15px;letter-spacing:-.01em}
+.teach .c .ti .en{font-family:var(--mono);font-size:11px;color:var(--faint);
+  letter-spacing:.04em;text-transform:none}
+.teach .c .meta{font-family:var(--mono);font-size:10.5px;color:var(--gold);
+  letter-spacing:.08em;white-space:nowrap}
+@media (max-width:560px){.teach .c .meta{white-space:normal}}
+
+/* ---------- 招生（并入 Graduates 的行） ---------- */
+.adm-line{margin:28px 0 0;padding-top:16px;border-top:1px solid var(--line);
+  font-size:13.5px;color:var(--muted);letter-spacing:.01em}
+.adm-line a{margin-left:12px;color:var(--gold);border-bottom:1px solid currentColor;
+  padding-bottom:1px;white-space:nowrap}
+.adm-line a:hover{color:var(--ink)}
+@media (max-width:560px){.adm-line a{margin-left:8px}}
 
 /* ---------- 页脚 ---------- */
 footer{border-top:1px solid var(--line);padding:20px clamp(18px,4vw,44px) 40px;
